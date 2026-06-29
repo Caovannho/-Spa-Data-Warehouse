@@ -1,0 +1,40 @@
+# ========== Visual Studio ==========
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.csproj.user
+
+# ========== SQL Server ==========
+*.mdf
+*.ldf
+*.bak
+*.log
+
+# ========== Python ==========
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.pyc
+
+# ========== Windows ==========
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ========== IDE ==========
+.idea/
+.vscode/
+
+# ========== File lớn (GitHub giới hạn 100MB) ==========
+*.zip
+*.rar
+*.7z
+*.iso

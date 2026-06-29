@@ -1,0 +1,34 @@
+----- Tổng số tiền thu của spa -----
+SELECT [Measures].[Revenue] ON COLUMNS FROM [Spa Data Warehouse]
+
+----- Tổng số tiền chi của spa -----
+SELECT [Measures].[Expense] ON COLUMNS FROM [Spa Data Warehouse]
+
+----- Tỷ lệ lợi nhuận -----
+WITH MEMBER [Measures].[Tỷ Lệ Lợi Nhuận] AS 
+    ([Measures].[Revenue] - [Measures].[Expense]) / [Measures].[Revenue]
+    , FORMAT_STRING = 'Percent'
+SELECT { [Measures].[Revenue], [Measures].[Expense], [Measures].[Tỷ Lệ Lợi Nhuận] } ON COLUMNS
+FROM [Spa Data Warehouse]
+
+----- Thu chi theo năm -----
+SELECT { [Measures].[Revenue], [Measures].[Expense] } ON COLUMNS,
+       [DIM Date].[Year].[Year].Members ON ROWS
+FROM [Spa Data Warehouse]
+
+----- Tổng lương -----
+SELECT [Measures].[Total Income] ON COLUMNS FROM [Spa Data Warehouse]
+
+----- Lương theo nhân viên -----
+SELECT [Measures].[Total Income] ON COLUMNS,
+       [DIM Employee].[Fullname].Members ON ROWS
+FROM [Spa Data Warehouse]
+
+----- Tổng tồn kho -----
+SELECT [Measures].[Stock Remaining] ON COLUMNS FROM [Spa Data Warehouse]
+
+
+----- Khách hàng -------
+
+WITH MEMBER [Measures].[Số Khách Hàng] AS COUNT([DIM Customer].[Customer ID].Members)
+SELECT [Measures].[Số Khách Hàng] ON COLUMNS FROM [Spa Data Warehouse]

@@ -1,0 +1,105 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="45be9f86-0411-4f54-83d3-349e5afa1f87" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Spa Data Warehouse</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>FACT Appointment</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="54bd90ce-1e14-468d-a232-22f21422fefd">
+          <ID>FACT Appointment</ID>
+          <Name>FACT Appointment</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="f29a0fea-df23-439f-b181-103952f71a96">
+            <DataSourceViewID>Spa Data Warehouse</DataSourceViewID>
+            <TableID>dbo_FACT_Appointment</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>FACT Inventory</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="0580752a-8586-431b-95d3-d6c001fc4701">
+          <ID>FACT Inventory</ID>
+          <Name>FACT Inventory</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="b187228e-af12-4f82-b5b8-dbf2238994cc">
+            <DataSourceViewID>Spa Data Warehouse</DataSourceViewID>
+            <TableID>dbo_FACT_Inventory</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>FACT Purchase</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="8d43777f-771e-4bc9-8a40-2648320e0b1e">
+          <ID>FACT Purchase</ID>
+          <Name>FACT Purchase</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="ec693e83-9da8-4de5-9b07-fa2eb95e3eab">
+            <DataSourceViewID>Spa Data Warehouse</DataSourceViewID>
+            <TableID>dbo_FACT_Purchase</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>FACT Salary</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="24805466-e419-436f-8ab0-3d7c9f3082ed">
+          <ID>FACT Salary</ID>
+          <Name>FACT Salary</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="e89b8c6c-d2ea-44c2-bc7e-3738324d07ed">
+            <DataSourceViewID>Spa Data Warehouse</DataSourceViewID>
+            <TableID>dbo_FACT_Salary</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>FACT Transaction</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="33cd96f4-1de1-4619-9182-91c68d52033b">
+          <ID>FACT Transaction</ID>
+          <Name>FACT Transaction</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="55ae7978-c898-432b-ba94-1a492e2c077d">
+            <DataSourceViewID>Spa Data Warehouse</DataSourceViewID>
+            <TableID>dbo_FACT_Transaction</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

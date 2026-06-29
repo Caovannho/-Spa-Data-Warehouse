@@ -1,0 +1,23 @@
+-- ============================================================
+-- BEAUTY SALON DATABASE - STORED PROCEDURES
+-- Source: https://github.com/Nakkeez/beauty-salon-db
+-- ============================================================
+
+USE `beauty_db`;
+
+-- ============================================================
+-- check_stock()
+-- Lấy danh sách sản phẩm có tồn kho dưới 15 đơn vị
+-- Dùng để kiểm tra hàng sắp hết cần nhập thêm
+-- ============================================================
+
+DELIMITER //
+CREATE PROCEDURE check_stock()
+BEGIN
+  SELECT *
+  FROM Product
+  WHERE stock < 15;
+END;
+//
+
+DELIMITER ;

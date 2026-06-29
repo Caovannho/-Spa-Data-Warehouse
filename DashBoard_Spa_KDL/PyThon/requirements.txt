@@ -1,0 +1,7 @@
+Các Thư Viên cài đặt:
+
+pyodbc 
+openpyxl
+pandas 
+plotly
+dash
